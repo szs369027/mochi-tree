@@ -1,0 +1,38 @@
+/* Character selection stays clear of the stage controls on phones and desktops. */
+#characterPicker { position: fixed; left: clamp(12px, 2.2vw, 26px); top: 88px; z-index: 35; font-family: inherit; color: #f7f2e8; }
+body.intro-ui-hidden #characterPicker { opacity: 0; visibility: hidden; pointer-events: none; }
+.character-toggle { display: flex; align-items: center; gap: 9px; min-height: 48px; max-width: 196px; padding: 5px 13px 5px 6px; border: 1px solid rgba(230,207,163,.32); border-radius: 16px; background: rgba(13,20,22,.82); color: inherit; box-shadow: 0 8px 30px #0005; backdrop-filter: blur(18px); cursor: pointer; touch-action: manipulation; }
+.character-toggle img { width: 36px; height: 38px; object-fit: contain; }
+.character-toggle-copy { display: grid; gap: 3px; text-align: left; }
+.character-toggle-copy small { color: #c7c2b6; font-size: 10px; letter-spacing: .12em; }
+.character-toggle-copy strong { font-size: 12px; font-weight: 500; }
+.character-chevron { width: 7px; height: 7px; margin-left: 5px; border-right: 1px solid #e6cfa3; border-bottom: 1px solid #e6cfa3; transform: rotate(45deg); }
+.character-toggle[aria-expanded="true"] .character-chevron { transform: rotate(225deg); }
+.character-panel { width: min(324px, calc(100vw - 24px)); margin-top: 10px; padding: 17px; border: 1px solid rgba(230,207,163,.28); border-radius: 22px; background: rgba(12,19,22,.96); box-shadow: 0 16px 64px #0009; backdrop-filter: blur(22px); }
+.character-panel[hidden] { display: none; }
+.character-panel h2 { margin: 0 0 5px; font-size: 16px; font-weight: 500; letter-spacing: .04em; }
+.character-panel-intro { margin: 0 0 14px; color: #aeb7b6; font-size: 11px; line-height: 1.6; }
+.character-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.character-option { position: relative; display: grid; justify-items: center; gap: 6px; min-height: 116px; padding: 9px 5px; border: 1px solid #ffffff16; border-radius: 14px; color: #e5e6e1; background: linear-gradient(155deg, #ffffff08, #ffffff02); cursor: pointer; font: inherit; touch-action: manipulation; }
+.character-option img { width: 68px; height: 76px; object-fit: contain; pointer-events: none; }
+.character-option span { font-size: 12px; }
+.character-option[aria-checked="true"] { border-color: #e6cfa3; background: #e6cfa318; }
+.character-option[aria-checked="true"]::after { content: '✓'; position: absolute; top: 7px; right: 9px; font-size: 12px; color: #e6cfa3; }
+.character-option.is-loading { opacity: .6; }
+.character-option:hover { border-color: #e6cfa388; }
+.character-option:focus-visible, .character-toggle:focus-visible { outline: 2px solid #f2dfba; outline-offset: 3px; }
+.character-status { min-height: 18px; margin: 12px 0 0; color: #d8c49f; font-size: 11px; line-height: 1.6; }
+.character-status[data-error="true"] { color: #f2aaa0; }
+@media (max-width: 640px) {
+  #characterPicker { left: 10px; top: calc(max(10px, env(safe-area-inset-top)) + 102px); }
+  .character-toggle { min-height: 43px; padding: 3px 10px 3px 4px; gap: 6px; border-radius: 13px; }
+  .character-toggle img { width: 30px; height: 34px; }
+  .character-toggle-copy small { font-size: 9px; }
+  .character-toggle-copy strong { font-size: 11px; }
+  .character-panel { max-height: calc(100dvh - 180px); overflow-y: auto; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .character-option, .character-toggle { transition: background .18s, border-color .18s, opacity .18s; }
+}
+
+.mood-btn:disabled { opacity: .35; cursor: default; }

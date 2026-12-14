@@ -1,0 +1,74 @@
+{
+  "canvas": [
+    450,
+    460
+  ],
+  "anchor": [
+    225,
+    450
+  ],
+  "roles": {
+    "helmet": {
+      "front": {
+        "file": "assets/characters/helmet/front.webp",
+        "bytes": 44554
+      },
+      "side": {
+        "file": "assets/characters/helmet/side.webp",
+        "bytes": 38402
+      },
+      "back": {
+        "file": "assets/characters/helmet/back.webp",
+        "bytes": 36068
+      },
+      "top": {
+        "file": "assets/characters/helmet/top.webp",
+        "bytes": 30422
+      },
+      "bottom": {
+        "file": "assets/characters/helmet/bottom.webp",
+        "bytes": 23604
+      }
+    },
+    "bee": {
+      "front": {
+        "file": "assets/characters/bee/front.webp",
+        "bytes": 36468
+      },
+      "side": {
+        "file": "assets/characters/bee/side.webp",
+        "bytes": 30172
+      },
+      "back": {
+        "file": "assets/characters/bee/back.webp",
+        "bytes": 36468
+      },
+      "top": {
+        "file": "assets/characters/bee/top.webp",
+        "bytes": 27080
+      },
+      "bottom": {
+        "file": "assets/characters/bee/bottom.webp",
+        "bytes": 39868
+      }
+    },
+    "orange": {
+      "front": {
+        "file": "assets/characters/orange/front.webp",
+        "bytes": 19642
+      },
+      "side": {
+        "file": "assets/characters/orange/side.webp",
+        "bytes": 15876
+      },
+      "back": {
+        "file": "assets/characters/orange/back.webp",
+        "bytes": 16400
+      },
+      "top": {
+        "file": "assets/characters/orange/top.webp",
+        "bytes": 18262
+      }
+    }
+  }
+}
